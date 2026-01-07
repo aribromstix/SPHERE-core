@@ -2,7 +2,7 @@
 
 If you discover a security issue, please report it privately.
 
-Email: contact@forgedg.tech
+Email: adam@forgedg.tech
 
 Please include:
 - description of the issue
